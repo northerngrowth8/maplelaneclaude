@@ -17,3 +17,16 @@ in this repo relating to MSFT datacenter capacity, buildout, or power footprint:
   capacity.
 - Exports (Word, PDF, etc.) are derived artifacts — regenerate them from the
   markdown, never edit them directly.
+
+### Automated tracking routines (do not duplicate)
+
+Two scheduled routines maintain the canonical document on branch
+`claude/microsoft-power-capacity-205dei`:
+
+- **Weekly sweep** (`trig_01PRaHtXFMiVARX7rjFE5r94`, Mondays 13:00 UTC): new
+  PPA announcements, EIA 860M generation go-lives, permit/interconnection news
+  at major campuses, capacity disclosures, neocloud contracts.
+- **Quarterly deep update** (`trig_01DD2qS8x1poftBWq2ggbNSs`, 1st of
+  Feb/May/Aug/Nov 14:00 UTC): earnings-call GW disclosures, 10-Q lease
+  recomputation (Step 4 of the doc), and — in August — the new Environmental
+  Data Fact Sheet series extension.
